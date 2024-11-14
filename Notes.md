@@ -9,3 +9,10 @@ You can also refer to this bash script to create that file for you.
 The script is located in scripts folder
 
 TODO: Make cmd script to fix that
+
+# Troubleshooting
+
+### Lock is active
+
+There's an error in the downloading process. Delete the `node.lock` file and restart the process.
+If this happens consistently, do file a issue with what you were doing before.
