@@ -20,3 +20,11 @@ If this happens consistently, do file a issue with what you were doing before.
 ### TargetCloseError('Frame detached.');
 
 Still figuring out why this occurs. It seems like Puppeteer complains when you force shut it down.
+
+# Diagnosing Exit Codes
+
+Use this if you are trying to figure out why the program is exiting
+
+### Code 2
+
+You provided an invalid option to the first question
