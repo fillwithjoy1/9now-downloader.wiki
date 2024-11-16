@@ -21,10 +21,14 @@ If this happens consistently, do file a issue with what you were doing before.
 
 Still figuring out why this occurs. It seems like Puppeteer complains when you force shut it down.
 
-# Diagnosing Exit Codes
+# Diagnosing Exit Codes (JavaScript file)
 
 Use this if you are trying to figure out why the program is exiting
 
 ### Code 2
 
 You provided an invalid option to the first question
+
+### Code 3
+
+Path variable was set to 0
