@@ -21,6 +21,10 @@ If this happens consistently, do file a issue with what you were doing before.
 
 Still figuring out why this occurs. It seems like Puppeteer complains when you force shut it down.
 
+### TimeoutError(`Timed out after waiting ${ms}ms`)
+
+This is indeed a weird error. If you are able to find a bug where this consistently occurs, make a issue!
+
 # Diagnosing Exit Codes (JavaScript file)
 
 Use this if you are trying to figure out why the program is exiting
@@ -32,3 +36,5 @@ You provided an invalid option to the first question
 ### Code 3
 
 Path variable was set to 0
+
+TODO: Will need to add strong typing to all code
