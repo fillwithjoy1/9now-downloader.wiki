@@ -9,3 +9,5 @@ Once downloaded, just run main.js with node by running
 ``Node main.js``
 
 and then follow the prompts on-screen
+
+TODO: Add jobs.ts documentation
