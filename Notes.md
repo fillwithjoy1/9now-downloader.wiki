@@ -15,7 +15,7 @@ TODO: Make cmd script to fix that
 ### Lock is active
 
 There's an error in the downloading process. Delete the `node.lock` file and restart the process.
-If this happens consistently, do file a issue with what you were doing before.
+If this happens consistently, do file an issue with what you were doing before.
 
 ### TargetCloseError('Frame detached.');
 
