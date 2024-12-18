@@ -19,7 +19,7 @@ If this happens consistently, do file an issue with what you were doing before.
 
 ### TargetCloseError('Frame detached.');
 
-Still figuring out why this occurs. It seems like Puppeteer complains when you force shut it down.
+Still figuring out why this occurs. Puppeteer is sometimes like that :(
 
 # Diagnosing Exit Codes (JavaScript file)
 
