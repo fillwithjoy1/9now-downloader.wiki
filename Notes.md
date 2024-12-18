@@ -21,10 +21,6 @@ If this happens consistently, do file an issue with what you were doing before.
 
 Still figuring out why this occurs. It seems like Puppeteer complains when you force shut it down.
 
-### TimeoutError(`Timed out after waiting ${ms}ms`)
-
-This is indeed a weird error. If you are able to find a bug where this consistently occurs, make a issue!
-
 # Diagnosing Exit Codes (JavaScript file)
 
 Use this if you are trying to figure out why the program is exiting
