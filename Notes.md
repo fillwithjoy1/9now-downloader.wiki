@@ -10,6 +10,8 @@ The script is located in scripts folder
 
 TODO: Make cmd script to fix that
 
+TODO: Add dependabot
+
 # Troubleshooting
 
 ### Lock is active
