@@ -4,8 +4,8 @@ By default the python script that runs after the JS script moves the files to a 
 
 Download all the repo requirements as set in the [requirements](requirements.md)
 
-Once downloaded, just run main.js with node by running
+Once downloaded, just run main.ts with node by running
 
-``Node main.js``
+``npx tsx main.ts``
 
 and then follow the prompts on-screen
