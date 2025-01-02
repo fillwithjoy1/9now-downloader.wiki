@@ -31,8 +31,4 @@ Use this if you are trying to figure out why the program is exiting
 
 You provided an invalid option to the first question
 
-### Code 3
-
-Path variable was set to 0
-
 TODO: Will need to add strong typing to all code
